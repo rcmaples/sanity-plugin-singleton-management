@@ -2,7 +2,7 @@
 
 # sanity-plugin-singleton-tools
 
-> This is compatible with Sanity versions 3.x, 4.x, 5.x, and 6.x.
+> This is compatible with Sanity versions 6.x (6.27.0 or later) and 7.x. For Sanity 3.x, 4.x, and 5.x, use version 1.x of this plugin.
 
 ## What does this plugin do?
 
@@ -127,12 +127,12 @@ This plugin is a modernized, actively maintained fork of `sanity-plugin-singleto
 
 ### What's New
 
-- ✅ **React 18/19 Support**: Compatible with modern React versions
-- ✅ **Sanity v3/v4 Support**: Works with both Sanity Studio versions
-- ✅ **Modern Tooling**: ESM/CommonJS dual package, better TypeScript support
+- ✅ **React 19 Support**: Compatible with modern React versions
+- ✅ **Sanity v6/v7 Support**: Works with both Sanity Studio versions
+- ✅ **Modern Tooling**: ESM-only package, better TypeScript support
 - ✅ **Comprehensive Tests**: 100% test coverage for reliability
 - ✅ **Active Maintenance**: Regular updates and dependency management
-- ✅ **Node 18+ Support**: Modern Node.js compatibility
+- ✅ **Node 22.12+ Support**: Modern Node.js compatibility
 
 ## Usage
 
