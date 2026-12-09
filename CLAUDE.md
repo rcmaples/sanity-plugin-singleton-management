@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-This is a Sanity Studio v3 plugin called `sanity-plugin-singleton-management` that provides utilities for managing singleton documents in Sanity Studio. The plugin reduces overhead when creating single-edit documents by restricting actions and providing convenient structure helpers.
+This is a Sanity Studio v6 and v7 plugin called `sanity-plugin-singleton-management` that provides utilities for managing singleton documents in Sanity Studio. The plugin reduces overhead when creating single-edit documents by restricting actions and providing convenient structure helpers.
 
 ## Development Commands
 
@@ -62,8 +62,8 @@ Users integrate this plugin by:
 - Built using `@sanity/plugin-kit` with TypeScript and ESM
 - Uses ESLint v9 flat config with Prettier formatting
 - Comprehensive test suite with Vitest (46 tests)
-- Supports React 18/19 and Sanity v3/v4 through peer dependencies
-- ESM package with dual CJS/ESM exports for maximum compatibility
+- Supports React 19 and Sanity v6/v7 through peer dependencies
+- ESM-only package (no CJS build)
 
 ## Maintenance
 
@@ -77,7 +77,6 @@ Users integrate this plugin by:
 
 - Dependabot configured for weekly updates
 - Manual updates: check compatibility with Sanity ecosystem first
-- Test against both React 18 and 19 when updating React types
 
 ### Branch Protection & CI/CD
 
