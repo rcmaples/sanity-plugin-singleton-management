@@ -62,7 +62,7 @@ Users integrate this plugin by:
 - Built using `@sanity/plugin-kit` with TypeScript and ESM
 - Uses ESLint v9 flat config with Prettier formatting
 - Comprehensive test suite with Vitest (46 tests)
-- Supports React 18/19 and Sanity v3/v4 through peer dependencies
+- Supports React 18/19 and Sanity v3–v7 through peer dependencies
 - ESM package with dual CJS/ESM exports for maximum compatibility
 
 ## Maintenance
