@@ -29,6 +29,20 @@ jobs:
       - name: Install dependencies
         run: npm ci --prefer-offline --no-audit
 
+      # npm <= 11.10 fails `npm audit signatures` with EMISSINGSIGNATUREKEY for
+      # packages with keyless provenance attestations (e.g. @sanity/mutate).
+      # See https://github.com/npm/cli/issues/10300
+      - name: Ensure npm supports attestation verification
+        if: matrix.node-version == 24
+        run: |
+          npm --version
+          npm install --global npm@11
+          npm --version
+
+      - name: Verify provenance attestations and signatures for dependencies
+        if: matrix.node-version == 24
+        run: npm audit signatures
+
       - name: Validate commit messages
         if: github.event_name == 'pull_request'
         run: npx commitlint --from HEAD~5 --to HEAD --verbose || echo "Skipping commit validation for legacy commits in modernization PR"
