@@ -32,8 +32,17 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 24
           cache: "npm"
+
+      # npm <= 11.10 fails `npm audit signatures` with EMISSINGSIGNATUREKEY for
+      # packages with keyless provenance attestations (e.g. @sanity/mutate).
+      # See https://github.com/npm/cli/issues/10300
+      - name: Ensure npm supports attestation verification
+        run: |
+          npm --version
+          npm install --global npm@11
+          npm --version
 
       - name: Install dependencies
         run: npm ci
