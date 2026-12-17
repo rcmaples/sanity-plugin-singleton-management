@@ -48,7 +48,11 @@ jobs:
         run: npm ci
 
       - name: Verify provenance attestations and signatures for dependencies
-        run: npm audit signatures
+        # registry.npmjs.com is used because some CDN edges cache a bogus
+        # text/plain "OK" body for attestations URLs on registry.npmjs.org,
+        # which makes npm fail with FETCH_ERROR / "not valid JSON".
+        # See https://github.com/npm/cli/issues/10368
+        run: npm audit signatures --registry=https://registry.npmjs.com/
 
       - name: Build package
         run: npm run build
