@@ -60,7 +60,7 @@ Users integrate this plugin by:
 ## Development Notes
 
 - Built using `@sanity/plugin-kit` with TypeScript and ESM
-- Uses ESLint v9 flat config with Prettier formatting
+- Uses ESLint v10 flat config with Prettier formatting
 - Comprehensive test suite with Vitest (46 tests)
 - Supports React 19 and Sanity v6 (6.27.0 or later) and v7 through peer dependencies
 - ESM-only package (no CJS build); requires Node.js 22.12 or later
