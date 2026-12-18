@@ -11,3 +11,22 @@ updates:
       prefix: "chore"
       prefix-development: "chore"
       include: "scope"
+    ignore:
+      # semantic-release v26 requires Node >= 26.13, which would force
+      # consumers of this package onto Node 26. Stay on the v25 line, which
+      # supports Node 22 and 24.
+      - dependency-name: "semantic-release"
+        update-types:
+          - "version-update:semver-major"
+      - dependency-name: "@semantic-release/changelog"
+        update-types:
+          - "version-update:semver-major"
+      - dependency-name: "@semantic-release/git"
+        update-types:
+          - "version-update:semver-major"
+      - dependency-name: "@semantic-release/github"
+        update-types:
+          - "version-update:semver-major"
+      - dependency-name: "@semantic-release/npm"
+        update-types:
+          - "version-update:semver-major"
