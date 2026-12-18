@@ -1,4 +1,4 @@
-[![CI](https://github.com/rcmaples/sanity-plugin-singleton-management/actions/workflows/ci.yml/badge.svg)](https://github.com/rcmaples/sanity-plugin-singleton-management/actions/workflows/ci.yml) [![codecov](https://codecov.io/github/rcmaples/sanity-plugin-singleton-management/graph/badge.svg?token=WYKSA756IY)](https://codecov.io/github/rcmaples/sanity-plugin-singleton-management)
+[![CI](https://github.com/rcmaples/sanity-plugin-singleton-management/actions/workflows/ci.yml/badge.svg)](https://github.com/rcmaples/sanity-plugin-singleton-management/actions/workflows/ci.yml) [![codecov](https://codecov.io/github/rcmaples/sanity-plugin-singleton-management/graph/badge.svg?token=WYKSA756IY)](https://codecov.io/github/rcmaples/sanity-plugin-singleton-management) [![Sanity Studio v7 support](https://are-we-v7-yet.sanity.dev/package/sanity-plugin-singleton-management/badge.svg)](https://are-we-v7-yet.sanity.dev/package/sanity-plugin-singleton-management)
 
 # sanity-plugin-singleton-tools
 
