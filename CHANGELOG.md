@@ -1,3 +1,15 @@
+# [2.0.0](https://github.com/rcmaples/sanity-plugin-singleton-management/compare/v1.2.0...v2.0.0) (2026-12-18)
+
+
+* feat!: require Sanity v6.27+/v7 and React 19, ship ESM-only ([6853a3e](https://github.com/rcmaples/sanity-plugin-singleton-management/commit/6853a3ebd494cdb7aebdc119c997aba66adf7a16)), closes [#279](https://github.com/rcmaples/sanity-plugin-singleton-management/issues/279)
+
+
+### BREAKING CHANGES
+
+* React 18 and Sanity versions below 6.27.0 are no longer
+supported, and the CommonJS entry point (dist/index.cjs) has been removed.
+Users on Sanity 3.x-5.x should stay on 1.x of this plugin.
+
 # [1.2.0](https://github.com/rcmaples/sanity-plugin-singleton-management/compare/v1.1.2...v1.2.0) (2026-12-18)
 
 
