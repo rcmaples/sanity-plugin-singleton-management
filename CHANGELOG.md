@@ -1,3 +1,18 @@
+# [1.2.0](https://github.com/rcmaples/sanity-plugin-singleton-management/compare/v1.1.2...v1.2.0) (2026-12-18)
+
+
+### Bug Fixes
+
+* **ci:** use npm 11+ and Node 24 so npm audit signatures passes ([bde2a17](https://github.com/rcmaples/sanity-plugin-singleton-management/commit/bde2a17fa0dc91496679ef9615418ddee649ea4c))
+* **ci:** verify signatures against registry.npmjs.com to avoid bad CDN cache ([d909fee](https://github.com/rcmaples/sanity-plugin-singleton-management/commit/d909feef723e13f2518c73650ce9b98c463d4e97))
+* **deps-dev:** downgrade semantic-release to v25 for Node 24 support ([6311f00](https://github.com/rcmaples/sanity-plugin-singleton-management/commit/6311f00f3bb97c6787cc48c99794807574f46c06))
+* **deps:** upgrade @sanity/plugin-kit to v12 to satisfy pkg-utils v14 peer range ([b76183b](https://github.com/rcmaples/sanity-plugin-singleton-management/commit/b76183b866f25778af6147a6f274ac35eaeb39b8))
+
+
+### Features
+
+* **deps:** update sanity to v7 and expand peer dependency range ([80f1694](https://github.com/rcmaples/sanity-plugin-singleton-management/commit/80f169483fc1978e2645fbaff17c2d24d2c1e8b2))
+
 ## [1.1.2](https://github.com/rcmaples/sanity-plugin-singleton-management/compare/v1.1.1...v1.1.2) (2026-10-21)
 
 
